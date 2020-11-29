@@ -1,4 +1,4 @@
-### ChildrenHas
+### ChildrenHash
 
 Scrolls to corresponding child element when one of the hashes is present in the url
 
