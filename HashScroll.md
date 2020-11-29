@@ -14,13 +14,13 @@ Scrolls to child element when the specified hash is present in the url
   - "#example"
   - "example"
 
-[`behavior`](#behavior)
+[`behavior`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#behavior)
 
-[`position`](#position)
+[`position`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#position)
 
-[`requiredPathname`](#requiredpathname)
+[`requiredPathname`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#requiredpathname)
 
-[`scrollFunc`](#scrollfunc)
+[`scrollFunc`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#scrollfunc)
 
 `children`
 

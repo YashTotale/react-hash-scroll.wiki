@@ -7,22 +7,22 @@ Component that pairs hashes with refs and scrolls to a corresponding ref when on
 `hashes`
 
 - **Required**
-- An object specifying the hashes and the refs or refs with options ([behavior](#behavior), [position](#position), [requiredPathname](#requiredpathname), [scrollFunc](#scrollfunc)) they correspond to
+- An object specifying the hashes and the refs or refs with options ([behavior](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#behavior), [position](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#position), [requiredPathname](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#requiredpathname), [scrollFunc](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#scrollfunc)) they correspond to
 - Hashes can include or exclude leading "#"
 
-[`behavior`](#behavior)
+[`behavior`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#behavior)
 
 - Applies to all hashes unless overridden by a ref with options
 
-[`position`](#position)
+[`position`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#position)
 
 - Applies to all hashes unless overridden by a ref with options
 
-[`requiredPathname`](#requiredpathname)
+[`requiredPathname`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#requiredpathname)
 
 - Applies to all hashes unless overridden by a ref with options
 
-[`scrollFunc`](#scrollfunc)
+[`scrollFunc`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#scrollfunc)
 
 - Applies to all hashes unless overridden by a ref with options
 

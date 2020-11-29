@@ -7,17 +7,17 @@ Scrolls to corresponding child element when one of the hashes is present in the 
 `hashes`
 
 - **Required**
-- Array of hashes or hashes with scroll options ([behavior](#behavior), [position](#position), [requiredPathname](#requiredpathname), [scrollFunc](#scrollfunc))
+- Array of hashes or hashes with scroll options ([behavior](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#behavior), [position](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#position), [requiredPathname](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#requiredpathname), [scrollFunc](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#scrollfunc))
 - Hashes can include or exclude leading "#"
 - Length should be equal to children length
 
-[`behavior`](#behavior)
+[`behavior`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#behavior)
 
-[`position`](#position)
+[`position`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#position)
 
-[`requiredPathname`](#requiredpathname)
+[`requiredPathname`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#requiredpathname)
 
-[`scrollFunc`](#scrollfunc)
+[`scrollFunc`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#scrollfunc)
 
 #### Example
 
