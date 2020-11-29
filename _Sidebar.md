@@ -1,6 +1,6 @@
 ## Components
 
-### [Reused Props](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props)
+### [Reused Props](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps)
 
 ### [HashScroll](https://github.com/YashTotale/react-hash-scroll/wiki/HashScroll)
 
