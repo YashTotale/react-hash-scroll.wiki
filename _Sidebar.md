@@ -1,15 +1,15 @@
-### Components
+Components
 
-#### [HashScroll](https://github.com/YashTotale/react-hash-scroll/wiki/HashScroll)
+- [HashScroll](https://github.com/YashTotale/react-hash-scroll/wiki/HashScroll)
 
-#### [MultiHash](https://github.com/YashTotale/react-hash-scroll/wiki/MultiHash)
+- [MultiHash](https://github.com/YashTotale/react-hash-scroll/wiki/MultiHash)
 
-#### [ChildrenHash](https://github.com/YashTotale/react-hash-scroll/wiki/ChildrenHash)
+- [ChildrenHash](https://github.com/YashTotale/react-hash-scroll/wiki/ChildrenHash)
 
-### Hooks
+Hooks
 
-#### [useHashScroll](https://github.com/YashTotale/react-hash-scroll/wiki/useHashScroll)
+- [useHashScroll](https://github.com/YashTotale/react-hash-scroll/wiki/useHashScroll)
 
-### Misc
+Misc
 
-#### [Reused Props](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps)
+- [Reused Props](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps)
