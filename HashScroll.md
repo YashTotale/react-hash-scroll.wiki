@@ -1,33 +1,39 @@
 ### HashScroll
 
+#### Summary
+
 Scrolls to child element when the specified hash is present in the url
+
+#### Demo
+
+[![View Hash Scroll Demo](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/react-hash-scroll-demos-ge3b4?initialpath=hash-scroll&module=/src/Demos/HashScrollDemo.tsx)
 
 #### Props
 
 `hash`
 
 - **Required**
-- Type: `string`
 - The [hash](<https://www.oho.com/blog/explained-60-seconds-hash-symbols-urls-and-seo#:~:text=A%20hash%20sign%20(%23)%20in,specific%20subsection%20of%20that%20document.>) that should trigger scroll to the element
 - Can include or exclude leading "#"
+- Type: `string`
 - Examples:
   - "#example"
   - "example"
 
-[`behavior`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#behavior)
+[`behavior`](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#behavior)
 
-[`position`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#position)
+[`position`](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#position)
 
-[`requiredPathname`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#requiredpathname)
+[`requiredPathname`](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#requiredpathname)
 
-[`scrollFunc`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#scrollfunc)
+[`scrollFunc`](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#scrollfunc)
 
 `children`
 
 - **Required**
-- Type: `ReactElement`
 - Must be a singular child (which **CANNOT** be text)
 - Custom children must forward refs to a dom element
+- Type: `ReactElement`
 
 #### Example
 

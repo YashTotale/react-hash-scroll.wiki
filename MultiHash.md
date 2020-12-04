@@ -1,28 +1,34 @@
 ### MultiHash
 
+#### Summary
+
 Component that pairs hashes with refs and scrolls to a corresponding ref when one of the hashes is present in the url
+
+#### Demo
+
+[![View Multi Hash Demo](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/react-hash-scroll-demos-ge3b4?initialpath=multi-hash&module=/src/Demos/MultiHashDemo.tsx)
 
 #### Props
 
 `hashes`
 
 - **Required**
-- An object specifying the hashes and the refs or refs with options ([behavior](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#behavior), [position](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#position), [requiredPathname](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#requiredpathname), [scrollFunc](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#scrollfunc)) they correspond to
+- An object specifying the hashes and the refs or refs with options ([behavior](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#behavior), [position](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#position), [requiredPathname](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#requiredpathname), [scrollFunc](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#scrollfunc)) they correspond to
 - Hashes can include or exclude leading "#"
 
-[`behavior`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#behavior)
+[`behavior`](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#behavior)
 
 - Applies to all hashes unless overridden by a ref with options
 
-[`position`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#position)
+[`position`](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#position)
 
 - Applies to all hashes unless overridden by a ref with options
 
-[`requiredPathname`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#requiredpathname)
+[`requiredPathname`](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#requiredpathname)
 
 - Applies to all hashes unless overridden by a ref with options
 
-[`scrollFunc`](https://github.com/YashTotale/react-hash-scroll/wiki/Reused-Props#scrollfunc)
+[`scrollFunc`](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#scrollfunc)
 
 - Applies to all hashes unless overridden by a ref with options
 
