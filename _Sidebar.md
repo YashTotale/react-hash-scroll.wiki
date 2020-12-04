@@ -10,4 +10,6 @@
 
 #### [useHashScroll](https://github.com/YashTotale/react-hash-scroll/wiki/useHashScroll)
 
-### [Reused Props](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps)
+### Misc
+
+#### [Reused Props](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps)
