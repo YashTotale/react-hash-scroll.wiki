@@ -2,7 +2,7 @@
 
 #### Summary
 
-Scrolls to corresponding child element when one of the hashes is present in the url
+Scrolls to a corresponding child element when one of the hashes is present in the url
 
 #### Demo
 
@@ -15,11 +15,13 @@ Scrolls to corresponding child element when one of the hashes is present in the 
 - **Required**
 - Array of hashes or hashes with scroll options ([behavior](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#behavior), [position](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#position), [requiredPathname](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#requiredpathname), [scrollFunc](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#scrollfunc))
 - Hashes can include or exclude leading "#"
+- Type: `string[] | BaseScrollOptionsWithHash[]`
 
 `children`
 
 - **Required**
 - Number of children should equal the number of hashes
+- Type: `ReactElement[]`
 
 [`behavior`](https://github.com/YashTotale/react-hash-scroll/wiki/ReusedProps#behavior)
 
